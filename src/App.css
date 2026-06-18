@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+background: #1a1a1a;
+background-image: url('./assets/background.png');
+display: flex;
+justify-content: center;
+}
+
+#root {
+width: 100%;
+display: flex;
+justify-content: center;
+}
+
+.container {
+width: 440px;
+background: #0b3567;
+overflow: hidden;
+}
+
+.header img,
+.footer img {
+width: 100%;
+display: block;
+}
+
+.content {
+padding: 0 20px 30px;
+text-align: center;
+color: white;
+}
+
+.content h3 {
+font-size: 16px;
+line-height: 1.8;
+font-weight: 400;
+margin: 15px 0;
+}
+
+.foto {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: -40px auto 5px;
+}
+
+.assalamualaikum,
+.wassalamualaikum {
+width: 340px;
+display: block;
+margin: 20px auto;
+}
+
+.pembatas-nama-atas,
+.pembatas-nama-bawah,
+.pembatas-tanggal-atas,
+.pembatas-tanggal-bawah,
+.isi-tanggal,
+.isi-nama,
+.pembatas {
+width: 320px;
+display: block;
+margin: 15px auto;
+}
+
+.qr-code {
+width: 80px;
+display: block;
+margin: 25px 28px 25px auto;
+}
+
+.footer {
+margin-top: 20px;
+}
+
+@media (max-width: 440px) {
+.container {
+width: 100%;
+}
+
+.content {
+padding: 0 15px 25px;
+}
+
+.content h1 {
+font-size: 34px;
+}
+
+.content h2 {
+font-size: 30px;
+}
+
+.content h3 {
+font-size: 14px;
+}
+
+.foto {
+width: 180px;
+height: 180px;
+}
+}
