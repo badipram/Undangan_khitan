@@ -106,3 +106,56 @@ width: 180px;
 height: 180px;
 }
 }
+
+
+.cover {
+  width: 440px;
+  height: 100vh;
+
+  background: #0b3567;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  text-align: center;
+}
+
+.cover h1 {
+  font-family: 'Cormorant Garamond', serif;
+  color: #d4af37;
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.cover h2 {
+  font-family: 'Cormorant Garamond', serif;
+  color: #d4af37;
+  font-size: 36px;
+  margin-top: 20px;
+}
+
+.cover-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #d4af37;
+}
+
+.open-btn {
+  margin-top: 30px;
+
+  padding: 12px 28px;
+
+  border: none;
+  border-radius: 30px;
+
+  background: #d4af37;
+  color: white;
+
+  font-size: 16px;
+  cursor: pointer;
+}
